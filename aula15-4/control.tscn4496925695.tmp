@@ -1,0 +1,61 @@
+[gd_scene load_steps=2 format=3 uid="uid://shcqoggh07cn"]
+
+[ext_resource type="Script" uid="uid://btu3dgwjv5c8n" path="res://control.gd" id="1_0fbet"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -1.0
+offset_right = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0fbet")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.193576
+anchor_top = 0.598765
+anchor_right = 0.396701
+anchor_bottom = 0.70216
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Acrescentar"
+
+[node name="Button2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Deletar"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="."]
+layout_mode = 0
+anchor_left = 0.153646
+anchor_top = 0.337963
+anchor_right = 0.432292
+anchor_bottom = 0.430556
+metadata/_edit_use_anchors_ = true
+
+[node name="LineEdit" type="LineEdit" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+placeholder_text = "Emoji + Descrição"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 715.0
+offset_top = 111.0
+offset_right = 1065.0
+offset_bottom = 565.0
+
+[node name="Label" type="Label" parent="VBoxContainer3"]
+layout_mode = 2
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
